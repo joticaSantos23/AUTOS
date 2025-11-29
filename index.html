@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Vehicles - Home</title>
+    <link href="https://img.freepik.com/foto-gratis/formas-geometricas-abstractas-fondo-o-textura_1194-301824.jpg?semt=ais_hybrid&w=740&q=80" rel="stylesheet">
+    <style>
+       
+        :root {
+            --color-primary: #FFCC00; 
+            --color-secondary: #000000; 
+            --color-bg-light: #FFFFFF; 
+            --color-text-dark: #333333;
+            --color-text-light: #F5F5F5;
+            --color-border: #EEEEEE;
+            --font-family: 'Open Sans', sans-serif;
+            --container-width: 1200px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            color: var(--color-text-dark);
+            background-color: var(--color-bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--color-text-dark);
+        }
+
+      
+        .icon {
+            font-size: 1rem;
+            margin-right: 5px;
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .top-bar {
+            background-color: var(--color-secondary);
+            color: var(--color-text-light);
+            font-size: 0.8rem;
+            padding: 8px 0;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-info span, .top-social a {
+            margin-right: 15px;
+            color: var(--color-text-light);
+        }
+        
+        .top-info span:not(:last-child) {
+            border-right: 1px solid #444;
+            padding-right: 15px;
+        }
+
+        .header-main {
+            padding: 15px 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-secondary);
+            text-transform: uppercase;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .main-nav ul li a {
+            padding: 10px 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .main-nav ul li a:hover, .main-nav ul li.active a {
+            color: var(--color-primary);
+        }
+
+        .login-register a {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-left: 15px;
+            text-transform: uppercase;
+        }
+
+
+        .hero-section {
+            background: url('https://i.revistapym.com.co/cms/2023/05/15081407/carros.jpg?w=412&d=2.625') no-repeat center center/cover;
+            height: 450px; 
+            position: relative;
+            color: var(--color-text-light);
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4); 
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            padding-top: 50px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 5px;
+        }
+
+        .hero-title span {
+            color: var(--color-text-light);
+            font-weight: 400;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 30px;
+        }
+
+        .search-options {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .search-options button {
+            background-color: #333;
+            color: var(--color-text-light);
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .search-options button.active {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+        }
+
+        .search-form {
+            display: flex;
+            background-color: var(--color-text-light);
+            padding: 10px;
+            border-radius: 4px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .search-form select, .search-form input {
+            padding: 12px;
+            border: 1px solid var(--color-border);
+            border-radius: 4px;
+            margin-right: 10px;
+            font-size: 1rem;
+            flex: 1;
+        }
+
+        .search-form select {
+            appearance: none; 
+            background: var(--color-text-light);
+        }
+
+        .search-form button {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            border: none;
+            padding: 10px 30px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .product-section {
+            padding: 50px 0;
+        }
+
+        .product-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .product-header h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .product-tabs button {
+            background: none;
+            border: none;
+            padding: 8px 15px;
+            margin-left: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--color-text-dark);
+            border-radius: 4px;
+        }
+
+        .product-tabs button.active {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 30px;
+        }
+
+        .product-card {
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            overflow: hidden;
+            background-color: var(--color-bg-light);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .product-image-box {
+            position: relative;
+            height: 180px;
+            overflow: hidden;
+        }
+
+        .product-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .product-image-box .tag {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 5px 10px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 4px;
+        }
+        
+        .product-image-box .price {
+            position: absolute;
+            bottom: 10px;
+            right: 0;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 8px 15px;
+            font-size: 1rem;
+            font-weight: 700;
+            clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%); 
+        }
+
+        .product-details {
+            padding: 15px;
+        }
+
+        .product-details h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+            height: 40px; 
+        }
+
+        .product-details p {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .product-meta {
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 0.8rem;
+            color: #999;
+            margin-top: 10px;
+        }
+
+        .product-meta span {
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .show-all-btn {
+            display: block;
+            width: 200px;
+            margin: 40px auto 0 auto;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            border: none;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .stats-section {
+            background: url('https://www.diariomotor.com/imagenes/2023/11/toyota-c-hr-2024-prueba-38.jpg?class=XL') no-repeat center center/cover;
+            color: var(--color-text-light);
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .stats-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6); 
+        }
+
+        .stats-container {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat-item p {
+            font-size: 1rem;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .news-section {
+            padding: 50px 0 80px 0;
+        }
+
+        .news-section h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 columnas de noticias */
+            gap: 30px;
+        }
+
+        .news-card {
+            background-color: var(--color-bg-light);
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .news-image-box {
+            position: relative;
+            height: 180px;
+            overflow: hidden;
+        }
+
+        .news-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .news-image-box .tag {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 5px 10px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 4px;
+        }
+
+        .news-details {
+            padding: 15px;
+        }
+
+        .news-details h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            line-height: 1.4;
+            height: 50px;
+        }
+
+        .news-meta {
+            font-size: 0.8rem;
+            color: #999;
+            padding-top: 10px;
+            border-top: 1px solid var(--color-border);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .main-footer {
+            background-color: var(--color-secondary);
+            color: var(--color-text-light);
+            padding: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .footer-content a {
+            color: var(--color-text-light);
+            margin-left: 15px;
+        }
+
+        .footer-links a:hover, .footer-social a:hover {
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-info">
+                <span>+65 6758 1231</span>
+                <span>1097 BUKIT MERAH LANE 3, #05-71, SINGAPORE 159718</span>
+                <span><span class="icon">🕒</span> MON - SAT 9.00 - 18.00</span>
+            </div>
+            <div class="top-social">
+                <a href="#">F</a>
+                <a href="#">in</a>
+                <a href="#">T</a>
+                <a href="#">I</a>
+                <a href="#"><span class="icon">👤</span> LOGIN</a>
+                <a href="#">REGISTER</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header-main">
+        <div class="container">
+            <div class="logo">commercial vehicles</div>
+            <nav class="main-nav">
+                <ul>
+                    <li class="active"><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">ALL VEHICLES</a></li>
+                    <li><a href="#">DEALERS LIST</a></li>
+                    <li><a href="#">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <div class="login-register">
+                <a href="#">ADD YOUR CAR</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">15 000+ <span>Vehicle Available</span></h1>
+                
+                <div class="search-options">
+                    <button class="active">All Condition</button>
+                    <button>New Cars</button>
+                    <button>Used Cars</button>
+                </div>
+
+                <form class="search-form">
+                    <select>
+                        <option>Choose Make</option>
+                    </select>
+                    <select>
+                        <option>Choose Model</option>
+                    </select>
+                    <input type="text" placeholder="Max Price">
+                    <button><span class="icon">🔍</span> SEARCH</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-section">
+        <div class="container">
+            <div class="product-header">
+                <h2>New/Used Cars</h2>
+                <div class="product-tabs">
+                    <button class="active">Popular Items</button>
+                    <button>Recent Items</button>
+                    <button class="active">Featured Items</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://mediapool.bmwgroup.com/cache/P9/201609/P90237243/P90237243-the-new-bmw-5-series-sedan-m-sport-10-2016-2249px.jpg" alt="BMW 5 Series">
+                        <span class="tag">NEW</span>
+                        <span class="price">$45 000</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>BMW 5 SERIES</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>80</span>
+                            <span>67/56</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://bmw.scene7.com/is/image/BMW/g60_ice_driving-dynamics-alternative_dsk_fb_en?qlt=80&wid=1024&fmt=webp" alt="BMW 5 Series">
+                        <span class="tag">NEW</span>
+                        <span class="price">$35 000</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>BMW 5 SERIES</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>18000</span>
+                            <span>15/18</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://www.lacitycars.com/blog/wp-content/uploads/2023/12/1_65842cbe0e7fb.jpg" alt="Hyundai Veloster">
+                        <span class="tag">NEW</span>
+                        <span class="price">$35 000</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>HYUNDAI VELOSTER</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>100</span>
+                            <span>45/56</span>
+                            <span>Semi-automatic</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://images.jazelc.com/uploads/doggettford-m2en/2025-Ford-Explorer-ST_11.jpg" alt="Ford Explorer">
+                        <span class="tag">NEW</span>
+                        <span class="price">$65 000</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>FORD EXPLORER</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>38000</span>
+                            <span>65/56</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                    
+                </a>
+                
+                </div>
+                
+            <div class="product-grid">
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://www.elcarrocolombiano.com/wp-content/uploads/2020/06/20200610-Salida-Malibu-01-AA.jpg" alt="BMW 5 Series">
+                        <span class="tag">NEW</span>
+                        <span class="price">$45 000</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>CHEVROLET MALIBU </h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>15800</span>
+                            <span>25/18</span>
+                            <span>Semi-Automatic</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://media.ed.edmunds-media.com/chevrolet/cruze/2013/oem/2013_chevrolet_cruze_sedan_2lt_fq_oem_1_1600.jpg" alt="BMW 5 Series">
+                        <span class="tag">NEW</span>
+                        <span class="price">$35 000</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>CHEVROLET CRUZE</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>100</span>
+                            <span>45/56</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://http2.mlstatic.com/D_Q_NP_2X_842209-MCO88362978813_072025-T.webp" alt="Hyundai Veloster">
+                        <span class="tag">NEW</span>
+                        <span class="price">$35 000</span>
+                    </div>
+                    <div class="product-details">
+                    <h3>NISSAN LEAF</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>18000</span>
+                            <span>45/56</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="product-card">
+                    <div class="product-image-box">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mercedes-Benz_W206_IMG_6380.jpg/1200px-Mercedes-Benz_W206_IMG_6380.jpg" alt="Ford Explorer">
+                        <span class="tag">NEW</span>
+                        <span class="price">$65 000</span>
+                    </div>
+                    <div class="product-details">
+                    <h3>MERCEDES-BENZ SLS</h3>
+                        <p>2015</p>
+                        <div class="product-meta">
+                            <span>100</span>
+                            <span>18/26</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                </a>
+
+            <button class="show-all-btn">SHOW ALL</button>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container stats-container">
+            <div class="stat-item">
+                <h3>15 500+</h3>
+                <p>CARS FOR SALE</p>
+            </div>
+            <div class="stat-item">
+                <h3>1750+</h3>
+                <p>VISITORS PER DAY</p>
+            </div>
+            <div class="stat-item">
+                <h3>3500+</h3>
+                <p>DEALER REVIEWS</p>
+            </div>
+            <div class="stat-item">
+                <h3>250+</h3>
+                <p>VERIFIED DEALERS</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2>News & Reviews</h2>
+            <div class="news-grid">
+                <a href="#" class="news-card">
+                    <div class="news-image-box">
+                        <img src="https://i.blogs.es/39ac19/model-s-update-5/1366_2000.jpg" alt="Tesla Model S">
+                        <span class="tag">VIDEO</span>
+                    </div>
+                    <div class="news-details">
+                        <h3>Tesla Model S: Top Secret Car Collector's Garage</h3>
+                        <div class="news-meta">
+                            <span>November 18, 2015</span>
+                            <span>No Comments</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="#" class="news-card">
+                    <div class="news-image-box">
+                        <img src="https://mitsubishi-motors.com.co/blog/wp-content/uploads/2023/09/Camioneta-XFC-Mitsubishi.jpg" alt="Back for a savvy">
+                    </div>
+                    <div class="news-details">
+                        <h3>Tap yourself on the back for being a savvy car shopper</h3>
+                        <div class="news-meta">
+                            <span>December 23, 2015</span>
+                            <span>No Comments</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="#" class="news-card">
+                    <div class="news-image-box">
+                        <img src="https://motormagazine.com.ar/wp-content/uploads/2024/05/Iveco-y-Navicam-entregaron-27-camiones-Stralis-Hi-Way-600s44-a-Don-Pedro-1.jpg.webp" alt="Mercedes-Benz SLS">
+                    </div>
+                    <div class="news-details">
+                        <h3>How The New Mercedes-Benz SLS AMG on the track</h3>
+                        <div class="news-meta">
+                            <span>December 1, 2015</span>
+                            <span>No Comments</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-copyright">
+                © 2016 Commercial Vehicles. Trademarks and brands are the property of their respective owners.
+            </div>
+            <div class="footer-links">
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Statement</a>
+                <a href="#">Ad Choices</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-social">
+                <a href="#">F</a>
+                <a href="#">in</a>
+                <a href="#">T</a>
+                <a href="#">I</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
